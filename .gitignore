@@ -1,0 +1,5 @@
+/target
+Cargo.lock
+*.md.report
+report.md
+.DS_Store

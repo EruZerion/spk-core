@@ -1,0 +1,8 @@
+# Example decision matrix for spk-core (dummy data, no real products).
+# First column: alternative name. Remaining columns: criterion values.
+# Comments, blank lines and quoted fields are supported.
+alternative,harga,kualitas,pengiriman,layanan
+Laptop A,12000000,8,4,7
+Laptop B,9500000,7,5,6
+Laptop C,15000000,9,3,8
+Laptop D,10500000,6,4,9

@@ -1,0 +1,7 @@
+# Pairwise comparison matrix for AHP (Saaty 1-9 scale), dummy judgements.
+# Rows/columns: harga, kualitas, pengiriman, layanan.
+,harga,kualitas,pengiriman,layanan
+harga,1,3,5,7
+kualitas,0.3333333333333333,1,3,5
+pengiriman,0.2,0.3333333333333333,1,3
+layanan,0.14285714285714285,0.2,0.3333333333333333,1

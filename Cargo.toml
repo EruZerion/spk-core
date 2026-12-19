@@ -1,0 +1,28 @@
+[package]
+name = "spk-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Zero-dependency Rust library and CLI for multi-criteria decision support (TOPSIS, SAW, AHP)"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/EruZerion/spk-core"
+homepage = "https://github.com/EruZerion/spk-core"
+documentation = "https://docs.rs/spk-core"
+keywords = ["spk", "mcdm", "topsis", "saw", "ahp"]
+categories = ["science", "mathematics", "command-line-utilities"]
+authors = ["EruZerion"]
+
+[lib]
+name = "spk_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "spk-core"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1

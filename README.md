@@ -17,6 +17,12 @@ It reads a decision matrix from CSV, validates it, runs a method and can emit a
 Markdown report. Everything is `std`-only: no external crates, no network
 access, no build scripts, works fully offline.
 
+## 📸 Preview
+
+![Preview spk-core](docs/preview-spk-core.png)
+
+Contoh keluaran (dari dokumentasi repo).
+
 ## Why this project
 
 Multi-criteria decision support is the backbone of many real information
